@@ -2,6 +2,6 @@
 
 小橙子基金主要用于股票投资，从基本面，技术面，消息面对A股市场进行筛选。
 
-[RESTful API介绍](../API)
+[RESTful API介绍](./API)
 
-[WEB GUI页面](../WEB)
+[WEB GUI页面](./WEB)
