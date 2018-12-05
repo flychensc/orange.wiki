@@ -6,6 +6,8 @@
 ## 框架
 ![architecture](https://github.com/flychensc/orange/blob/master/sample/architecture.png)
 
+**BACKEND**和**STOCK**负责加工数据
+
 [Python API介绍](./API)
 
 [WEB GUI页面](./WEB)
