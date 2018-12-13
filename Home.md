@@ -8,6 +8,6 @@
 
 **BACKEND**和**STOCK**负责加工数据
 
-[Python API介绍](./API)
+[Stock API介绍](./API)
 
 [WEB GUI页面](./WEB)
