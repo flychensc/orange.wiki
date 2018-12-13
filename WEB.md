@@ -1,4 +1,4 @@
-简介
+WEB由Navel(脐橙)提供服务
 
 ***
 WEB由backend和webgui两个app组成
