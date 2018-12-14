@@ -198,29 +198,81 @@ JSON
 ### 返回结果
 ```json
 {
-    "2015-12-31": {
-        "income": "1583011.0",
-        "profit": "295407.0",
-        "liability": "1508803.0",
-        "income_yoy": "28.3",
-        "profit_yoy": "24.17",
-        "liability_yoy": "32.05"
-    },
-    "2016-12-31": {
-        "income": "1699959.0",
-        "profit": "312313.0",
-        "liability": "1426776.0",
-        "income_yoy": "7.39",
-        "profit_yoy": "5.72",
-        "liability_yoy": "-5.44"
-    },
-    "2017-12-31": {
-        "income": "1820009.0",
-        "profit": "332933.0",
-        "liability": "1392096.0",
-        "income_yoy": "7.06",
-        "profit_yoy": "6.6",
-        "liability_yoy": "-2.43"
-    }
+    "annual_report": [
+        {
+            "year": "2015-12-31",
+            "income": "-",
+            "profit": "27772000.0",
+            "liability": "2040926100.0",
+            "income_yoy": "-",
+            "profit_yoy": "0.52",
+            "liability_yoy": "7.01"
+        },
+        {
+            "year": "2016-12-31",
+            "income": "-",
+            "profit": "27910600.0",
+            "liability": "2215610200.0",
+            "income_yoy": "-",
+            "profit_yoy": "0.5",
+            "liability_yoy": "8.56"
+        },
+        {
+            "year": "2017-12-31",
+            "income": "-",
+            "profit": "28745100.0",
+            "liability": "2394598700.0",
+            "income_yoy": "-",
+            "profit_yoy": "2.99",
+            "liability_yoy": "8.08"
+        }
+    ]
+}
+```
+
+## tick-data
+
+### URL
+
+http://127.0.0.1:8000/data/{code}/tick_data?start={start}&end={end}
+
+### HTTP请求格式
+
+JSON
+
+### 请求参数
+
+**code**: 股票代码
+
+**start**: 开始日期
+**end**: 结束日期
+
+### 返回结果
+```json
+{
+    "tick_data": [
+        {
+            "date": "2018-12-12",
+            "sec1_buy": 116700442.59999946,
+            "sec1_sell": 419820054.3600004,
+            "sec2_buy": 385616516.880003,
+            "sec2_sell": 1098871098.5199935,
+            "sec3_buy": 756809227.6800102,
+            "sec3_sell": 2785750739.599976,
+            "sec4_buy": 1893022124.9400473,
+            "sec4_sell": 4300666577.389985
+        },
+        {
+            "date": "2018-12-13",
+            "sec1_buy": 559736851.4999963,
+            "sec1_sell": 370203304.82999754,
+            "sec2_buy": 1738988691.7500036,
+            "sec2_sell": 1884116095.5000074,
+            "sec3_buy": 2468756261.5800157,
+            "sec3_sell": 4804794543.799816,
+            "sec4_buy": 3454527256.100048,
+            "sec4_sell": 7839898293.699618
+        }
+    ]
 }
 ```
