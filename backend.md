@@ -286,3 +286,41 @@ JSON
     ]
 }
 ```
+
+## notices
+
+### URL
+
+http://127.0.0.1:8000/data/{code}/notices?recent={recent}
+
+### HTTP请求格式
+
+JSON
+
+### 请求参数
+
+**code**: 股票代码
+
+**recent**: 最近几天
+
+### 返回结果
+```json
+{
+    "notices": [
+        {
+            "no": 1,
+            "date": "2018-12-18",
+            "tye": "临时公告",
+            "title": "工商银行董事会决议公告",
+            "URL": "http://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80001067&gather=1&id=4934842"
+        },
+        {
+            "no": 2,
+            "date": "2018-12-18",
+            "tye": "临时公告",
+            "title": "工商银行H股公告",
+            "URL": "http://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80001067&gather=1&id=4934841"
+        }
+    ]
+}
+```
