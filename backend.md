@@ -310,14 +310,14 @@ JSON
         {
             "no": 1,
             "date": "2018-12-18",
-            "tye": "临时公告",
+            "type": "临时公告",
             "title": "工商银行董事会决议公告",
             "URL": "http://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80001067&gather=1&id=4934842"
         },
         {
             "no": 2,
             "date": "2018-12-18",
-            "tye": "临时公告",
+            "type": "临时公告",
             "title": "工商银行H股公告",
             "URL": "http://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80001067&gather=1&id=4934841"
         }
