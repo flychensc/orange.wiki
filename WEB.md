@@ -15,8 +15,11 @@ WEB由backend和webgui两个app组成
 ### 个股详情页面
 
 ![概览](https://github.com/flychensc/orange/blob/master/sample/detail-01.png)
+
 ![基本面](https://github.com/flychensc/orange/blob/master/sample/detail-02.png)
+
 ![技术面](https://github.com/flychensc/orange/blob/master/sample/detail-03.png)
+
 ![消息面](https://github.com/flychensc/orange/blob/master/sample/detail-04.png)
 
 ### 后台数据管理
