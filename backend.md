@@ -469,3 +469,54 @@ JSON
     ]
 }
 ```
+
+## risefail-stats
+
+### URL
+
+http://127.0.0.1:8000/data/rise_fail_stats?recent={recent}
+
+### HTTP请求格式
+
+JSON
+
+### 请求参数
+
+**recent**: 最近几天
+
+### 返回结果
+```json{
+    "data": [
+        {
+            "date": "2018-12-17",
+            "rise": 2114,
+            "fail": 1283,
+            "nochange": 148
+        },
+        {
+            "date": "2018-12-18",
+            "rise": 1527,
+            "fail": 1834,
+            "nochange": 182
+        },
+        {
+            "date": "2018-12-19",
+            "rise": 499,
+            "fail": 2958,
+            "nochange": 85
+        },
+        {
+            "date": "2018-12-20",
+            "rise": 2448,
+            "fail": 912,
+            "nochange": 187
+        },
+        {
+            "date": "2018-12-21",
+            "rise": 1279,
+            "fail": 2101,
+            "nochange": 167
+        }
+    ]
+}
+```
