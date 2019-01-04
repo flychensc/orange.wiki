@@ -12,16 +12,22 @@ WEB由backend和webgui两个app组成
 
   主要负责前端视觉呈现
 
+### 大盘概览页面
+
+![01](https://github.com/flychensc/orange/blob/master/sample/basic-01.PNG)
+
+![02](https://github.com/flychensc/orange/blob/master/sample/basic-02.PNG)
+
+![03](https://github.com/flychensc/orange/blob/master/sample/basic-03.PNG)
+
 ### 个股详情页面
 
-![概览](https://github.com/flychensc/orange/blob/master/sample/detail-01.png)
+![01](https://github.com/flychensc/orange/blob/master/sample/detail-01.PNG)
 
-![基本面](https://github.com/flychensc/orange/blob/master/sample/detail-02.png)
+![02](https://github.com/flychensc/orange/blob/master/sample/detail-02.PNG)
 
-![技术面](https://github.com/flychensc/orange/blob/master/sample/detail-03.png)
-
-![消息面](https://github.com/flychensc/orange/blob/master/sample/detail-04.png)
+![03](https://github.com/flychensc/orange/blob/master/sample/detail-03.PNG)
 
 ### 后台数据管理
 
-![数据库](https://github.com/flychensc/orange/blob/master/sample/database-01.png)
+![数据库](https://github.com/flychensc/orange/blob/master/sample/database.PNG)
